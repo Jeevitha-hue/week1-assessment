@@ -1,3 +1,0 @@
-﻿# week1-assessment
-
- Readme2
